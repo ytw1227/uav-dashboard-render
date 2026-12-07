@@ -1,0 +1,1166 @@
+{
+  "schema_version": 1,
+  "created_at": "2026-12-07T01:53:44.503814+00:00",
+  "purpose": "Windows results viewing and sharing only",
+  "read_only": true,
+  "inventory": {
+    "regions": 2,
+    "bundle_pins": 4,
+    "database_storage": "lossless gzip, restored at build",
+    "read_only": true
+  },
+  "files": [
+    {
+      "path": ".gitignore",
+      "bytes": 135,
+      "sha256": "647e17488f7da92cc4196b76879d984aa7b89e2a5be3d0a73ed84fb7c2ae5bd7",
+      "category": "packaged_file"
+    },
+    {
+      "path": "README_배포.txt",
+      "bytes": 1746,
+      "sha256": "f705e99b07317c874794e6732a7354f7465af3a762848e1f49be1f7c72d132c8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "VERIFICATION.json",
+      "bytes": 877,
+      "sha256": "e1c11acdb63fe5fe717889d50bdb1531c04937f7925b07ab0688344a0ac30ad6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/READY",
+      "bytes": 86,
+      "sha256": "1665d8e33b9176b52bba864c56591574fffaa0188916ca16c47af54e9c7c6af6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/data.sqlite.gz",
+      "bytes": 15169712,
+      "sha256": "836637aa1c0034d7c8457794555c87135d289d21411a8a95556b7ab160e78a93",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/manifest.json",
+      "bytes": 9823,
+      "sha256": "6763716ec0a85e32e3d30c22394dc623f6c9ab4b48a4c6631ad133e62c8afe73",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/scene.json",
+      "bytes": 175116,
+      "sha256": "5c25dc8f5e26c927e6b74c7a30a0a60f8ce3aebb7da14cf5e6b122ed3466d3da",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/READY",
+      "bytes": 86,
+      "sha256": "a9b84df27ee3502a3feb77ec2c6f216acdcf38c161e6282708eedf25fb08e5c7",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/data.sqlite.gz",
+      "bytes": 8261783,
+      "sha256": "b0318c9631caa0fba60f36a1a5f85994f987736707f47e8256f5404baf085941",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/manifest.json",
+      "bytes": 9672,
+      "sha256": "e92964ae338ef8b106c3b6e433e27a0d89b1b68c3ad87c3bf8c1890ba7ead714",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/nominal-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/scene.json",
+      "bytes": 109853,
+      "sha256": "4aef0144b5f84647526fa7dfa01b51965422ebc331a2cc6ad10702d5974e6777",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/READY",
+      "bytes": 86,
+      "sha256": "2993faee08cd732a1c09e6cd6b70849cbbe0ca3eb9fc09ffca3c2690cea7d15c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/data.sqlite.gz",
+      "bytes": 18270114,
+      "sha256": "eee6ccdc54acbcaf5599c3e93e14ce36046cabadfd528665ed7dbc8bbbbea09d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/manifest.json",
+      "bytes": 24822,
+      "sha256": "21da2c0378c99ea13733a5eda644845411a39f9cd281e636541ac8e1ed1c3195",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/regional_evaluation.json",
+      "bytes": 242171,
+      "sha256": "79add0dd55a5da6c040ff8a8c8d5d2cc3fc45d4ee5be360b05b070f392bca35d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/scene.json",
+      "bytes": 175116,
+      "sha256": "5c25dc8f5e26c927e6b74c7a30a0a60f8ce3aebb7da14cf5e6b122ed3466d3da",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/READY",
+      "bytes": 86,
+      "sha256": "a1af9eeef6b28d60ccc3fe46a9b6db09104378b5826a48100af992cda4ce0918",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/data.sqlite.gz",
+      "bytes": 9805969,
+      "sha256": "a7efe4f3495d118f66ccc5ebaccce45dcd92258f9c52ea40a8e339c1793285c3",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/manifest.json",
+      "bytes": 24635,
+      "sha256": "9c0d1c5a422fe4c5b12d2497f726f6da43455b91ef78db97fa89723b5799f4f3",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/regional_evaluation.json",
+      "bytes": 175671,
+      "sha256": "a363d5be50b5ec239a5bab797be5e6b288ea172cd04bb0454cf762e726f71cce",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/scene.json",
+      "bytes": 109853,
+      "sha256": "4aef0144b5f84647526fa7dfa01b51965422ebc331a2cc6ad10702d5974e6777",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_corrections/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa.json",
+      "bytes": 57828,
+      "sha256": "8ebfba1555d0ffbcb078d9298f07ccf657b640bcffa49b445c2f7fa89958ae44",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_corrections/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4.json",
+      "bytes": 20036,
+      "sha256": "7e60e2a660b4e7144a714a1bb4ce4eea42ad617a1e355f42e8a4340a56f6e010",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_evaluations/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa.json",
+      "bytes": 374360,
+      "sha256": "7846049df898892a4e929726bce8f7d26d19dae9cf63a3a2f0c7b2fd1410afe0",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_evaluations/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4.json",
+      "bytes": 270695,
+      "sha256": "3bb271a6cc95f51919e1751be82099e2b00e5953fcda6342ed797b617cb3a197",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_model_metrics/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa.json",
+      "bytes": 2142,
+      "sha256": "7d570536dc6387ee7dd881312d348492a948c90381c266d25249da41edfd16b8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_model_metrics/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4.json",
+      "bytes": 2145,
+      "sha256": "af9fa78fa23527ac76361a409b0b06e3e2fca98654d0d07c4f629fbd55fda4ef",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_operations/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa.json",
+      "bytes": 3455409,
+      "sha256": "8dbf282544e81e1f145e398cef087d13d098dba7b9a77e2f665b6bfd62ca212c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/flight_operations/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4.json",
+      "bytes": 1804957,
+      "sha256": "75061183ecc3afb58cf64f700c1664a7d7418c5c3874fe9325a8033c8c5a2aa8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/results/viewer-catalog.json",
+      "bytes": 957,
+      "sha256": "d1780ad57d9e20ab348bbd7a31a14ebd91701199676a1d991da7b7a9f4bf70ff",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1/halfsec_joint/mission.py",
+      "bytes": 8147,
+      "sha256": "be70e6267c256d5b6a2d45fc94f9e8cd2e20c601ba2ceb08fdfa4a94016ad595",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1/halfsec_joint/model.py",
+      "bytes": 2687,
+      "sha256": "289076ca15edb023d0b9bfcb186dc883149f419ff2a0e33249521785a62b0379",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1/halfsec_joint/run.py",
+      "bytes": 20123,
+      "sha256": "0611168271def5429501545e700154997e9059dc81746af992deb39334485149",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1/transformer_upgrade/alerts.py",
+      "bytes": 6030,
+      "sha256": "076bc464bdf8107a3fdb25da1875d0b356096645403033438dab430772437609",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1/transformer_upgrade/capture.py",
+      "bytes": 4067,
+      "sha256": "7b4bb8a4136b07db356a428efc8d43b1e61e8073afd142c0030b589a4b2409f4",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/code/final_v1_fast/runner.py",
+      "bytes": 10392,
+      "sha256": "6e458a7b6b9031dfc2c013525ac92f7fc1f377310a5d3355cb54a61e8fd2487e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/team-update/versions/e7f4517a83949f2a955df3dcaa041e939328364c/snapshot.json",
+      "bytes": 106,
+      "sha256": "3d7d184bd9fdec7bcc34a8a632804cc0356ab60feb5d7c38e9cdf38d9fcbaf0b",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data/two_regions.html",
+      "bytes": 10436084,
+      "sha256": "cd159193f2fdeb2aa2be3a11915989d7e93e8edde0bb3db258f306ffd2d9302e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "data_archives.json",
+      "bytes": 921,
+      "sha256": "32ef9fd50ba2c31576002454aa67cce4340ff2a86193e832aa4c20f61f468605",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/__init__.py",
+      "bytes": 75,
+      "sha256": "2657b633636db7966ebecf5f7817eaf94fdc912de38bc7b4fdfe9a5495c37cd9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/__main__.py",
+      "bytes": 12110,
+      "sha256": "3f1fbdf218a14ba5a22aac998872ac30c2e33f3e9b2fda223a921e888abcaf63",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/data/region_selection.json",
+      "bytes": 17670,
+      "sha256": "93c1e98ef193dcae460b93bc0d38021e3de2d1c43715b1325cc6e9908d55c2cc",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/desktop.py",
+      "bytes": 3252,
+      "sha256": "f3f0399310aa24a17cec7f6100fcc22f46a42868fdaf056415f59c7fda7485ba",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/flight_recall.py",
+      "bytes": 20076,
+      "sha256": "6401e248fe3d0bc105f7a872f3e85599ff866cc75a04c6f472fabc1b2a87af6f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/flight_recall_numeric.py",
+      "bytes": 6888,
+      "sha256": "f37a911c708d8242887200368008ddfc5d459345ad7029ff509c4f4f1a431443",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/flight_recall_rules.py",
+      "bytes": 9580,
+      "sha256": "bdf28c1269924acf5d696beb8ee2a824a73b7752eaafb6d035b75378817179ff",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/git_runtime.py",
+      "bytes": 2975,
+      "sha256": "a8dd0a8a769d0efc821b6efcc3b3b8f3f193d2cc3188ba509168ffb07e9e3b18",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/incident_view_adapter.py",
+      "bytes": 2035,
+      "sha256": "9b1d7609c73d31192846263fafb661d086d1afc76fccfe5af1f3f3c2e56ca2dc",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/ingest.py",
+      "bytes": 14330,
+      "sha256": "c31f4a506025df281e67fe385e000b77db1146932bfb0ed60be23a16d9d279e6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/library_view.py",
+      "bytes": 24264,
+      "sha256": "cd70021bfae83ce58b8df7aa2ba22228eccd7dc4903e7042e0352fca030b4faf",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/local_map.js",
+      "bytes": 7863,
+      "sha256": "6795c164e9c9e7401f736b2fa908da593e9973597f2ede1b7b9eb83167cc3f42",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/local_view.py",
+      "bytes": 55904,
+      "sha256": "f63dd340d7dbe0a2ba4ab10ad4478f41e4d7287b30ce1f3b113f6c4f9d147236",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/managed_service.py",
+      "bytes": 1429,
+      "sha256": "0a682266e7b797345d6c61231f5e3495a24215c73662f422689823d7f90903ad",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/package_web.py",
+      "bytes": 9860,
+      "sha256": "f0dfa0ec541506dce2db8329abce28521ff7d23439ac7fadf6bdfdc4abac5e0c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/portable.py",
+      "bytes": 7415,
+      "sha256": "c0304aecef14d6a46e63d508367f6c3b75007f236fbb3a7048d61a40f78ec884",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/read_only_runs.py",
+      "bytes": 5924,
+      "sha256": "f803849b0871e4bd2b1f6bb74d974e6d5b982e6dec554737d139fd9143539e97",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/region_selection.py",
+      "bytes": 5274,
+      "sha256": "f74b222db33293969e0df35144347e9be187075469b770ac03151ff0513db19f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/registry_notice.py",
+      "bytes": 4486,
+      "sha256": "ce3a51b18ab67bda4fc38cde4efa4b11cd858c72c9bf9f9b58673b2003736d83",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/bootstrap.js",
+      "bytes": 1510,
+      "sha256": "c09ce50b852acbe0b0c7ef583f9e772b4ed22b88fe77bba147c449b0c29c1669",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/controls.js",
+      "bytes": 10992,
+      "sha256": "4426fc9937104691803689ac1158264f345a0f096e0ee8929e9da7923c2c1084",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/drone_camera_math.js",
+      "bytes": 9165,
+      "sha256": "a4fc45f2c71e617f363f5065a041d190d984fd1f2aa3ffe6a8c88b4223affb0b",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/drone_view_gl.js",
+      "bytes": 17960,
+      "sha256": "bd848f9bc6b17ca78a230ad8303e4363ba8e0288a63bafe42abc1912d41aee16",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/drone_views.css",
+      "bytes": 10039,
+      "sha256": "a1e5b32d5b5be376b5583f40d7da81496b74e09848d3a21b714b98cd298a32db",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/drone_views.js",
+      "bytes": 31110,
+      "sha256": "e328b61818fba95440db7e7d7bdb1c3574373fc49dcc41397a8e0791ca885157",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/evaluation_read.js",
+      "bytes": 682,
+      "sha256": "ded5ba9dacc9e5a369760624e0b1736a34d9c17aaad24301504f07ce6681afe2",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/incident_drone_view.css",
+      "bytes": 5795,
+      "sha256": "9fc9c06f89d2e3e21d2c02302873d6d783da9121110e4ba49a86ec24952bee3c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/incident_drone_view.js",
+      "bytes": 20431,
+      "sha256": "c99bd32f2096e1dbedf0bb7198ac9475c18b294fd4dcf005830d0d0a741fa14a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/incident_movement_lifetime.js",
+      "bytes": 5129,
+      "sha256": "9a7cdb3860f1efa40d154f5272182c4fb8a95836a2df007e3c80f603e4d14774",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/lower_analysis.css",
+      "bytes": 7266,
+      "sha256": "4dda207346f5f075fdca60eeb5e72826d347592b993d59d02ddb9e03af23b086",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/lower_analysis.js",
+      "bytes": 17899,
+      "sha256": "6c5e57820b6c070ce5afbc51971d58f34e4edf003a088b6f8119c723b30cc379",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/map_display.js",
+      "bytes": 3559,
+      "sha256": "ecc7d3f617c1482f6bccb54f938d37b7d5fee6b836d8bcd8ff11bd8a26713828",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/model.css",
+      "bytes": 6593,
+      "sha256": "cfc2701c16b53fed5db2f9e3045e5ec323501a7898681bf35e2f6a6e33211318",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/operations.css",
+      "bytes": 6155,
+      "sha256": "2d1b65143e61fc48a03d45c61493df0e25c4804388a3996236e06b0237e0afaa",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/operations.js",
+      "bytes": 33034,
+      "sha256": "225b5c82eb583ab00e28175427bf3766d9a1f1a6f589062a1ce92d18f4b04af2",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/operations_bindings.css",
+      "bytes": 512,
+      "sha256": "6a4c248f2fb080603ee2149561c742a1e5c667a2410407032822784a7bdb06ac",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/operations_bindings.js",
+      "bytes": 8405,
+      "sha256": "185de25331009f6d11a57327a1dbc549c91b94b31abd1e9d1ad59ab5cf21c622",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/relay_missions.css",
+      "bytes": 6515,
+      "sha256": "de0583367aa2edeab02bca49df69401265137affe50787231ef16ed69900a8db",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/relay_missions.js",
+      "bytes": 21024,
+      "sha256": "715a1ed37a997a4d9555ebb878366d059a7c09716fa8271bf1f0bb6b55499496",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/right_network.css",
+      "bytes": 8867,
+      "sha256": "222728db2b029a74a74b9c4c01505a56c2a27fcd7c1fe8742e5ab43c691ebb14",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/right_network.js",
+      "bytes": 16840,
+      "sha256": "22a43b309bdd278faec7e50ad7303945de7ad1e9fbac0674938ba68ad04f3a4e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/surface.css",
+      "bytes": 1428,
+      "sha256": "09f5db84d9e32fd032df2cccdeab1a0b41cc0c27945f24ef751cb162f188ec45",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/team_flight.js",
+      "bytes": 7190,
+      "sha256": "0933eed3cd781908b22b2192aadb95586ed86dfbf78f282e7b0a5f07eda52cf5",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/team_model.js",
+      "bytes": 25000,
+      "sha256": "4a1c1a3a2e8384ef30ef698fa385c26fe5623c77a3aa67621ccf953fd0658955",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_assets/team_readouts.js",
+      "bytes": 6659,
+      "sha256": "245c5faae679f55259c4358d16fab25e6ed110809e7adb827de8a990783ea17f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/replay_view.py",
+      "bytes": 18244,
+      "sha256": "e46d6b79d5a7a6360e047974478d3175891dddd3fb595b6461a748b11dcfc4b4",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/requirements.txt",
+      "bytes": 16,
+      "sha256": "19869985326de572eb4bcddc99d96449511ab68d4313498ce7cf3ed51a3737af",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/right_network_adapter.py",
+      "bytes": 9551,
+      "sha256": "1a1460e299a05b658ced75ef2ea9aefa013ee360c1d6436e12ea154669bb572f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/service.py",
+      "bytes": 5801,
+      "sha256": "94a3d58234429a51c3a94844e6fa0c759bd7b41c4fe1f640ce875accb47e1e27",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/sharing_health.py",
+      "bytes": 6131,
+      "sha256": "53b60c2474c040e0b2aaf437a756972f09f259e13b80a4b019fd8120d2968e23",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_analysis.py",
+      "bytes": 5157,
+      "sha256": "296b0f26dbdac2a1d2dcd4dc416cb570e6129e3bd2ebd68c37f8a6ec11efa271",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_baseline.py",
+      "bytes": 13384,
+      "sha256": "a74610eaa2fc18f5145d9ce9500bda7f5c8d236fd2bcab3bfae1c6c5207473a9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_baseline_record.py",
+      "bytes": 3375,
+      "sha256": "a8c933bfce0fbaa081a96bcf4d6283973f6fdd9b66e6586f57f0d2818a281681",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_bundle.py",
+      "bytes": 27931,
+      "sha256": "7a245bae0a15128b98d462a26d786eb328b82fa59b0e20887d98b752798e0f0a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_capture.py",
+      "bytes": 20057,
+      "sha256": "00e56947e978f21955adbdd36cb239ee2423dbb7d0a152b6d33fb7cff6c96027",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_correction_backfill.py",
+      "bytes": 13564,
+      "sha256": "b330b02009d5a0835500734ac6241b4e1295e295c017312a47aa032247f442f7",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_correction_probe.py",
+      "bytes": 10328,
+      "sha256": "77f01ea4d217418d32e4636c6e8c11fca460aa2f10bfd6e815bb258b7a6c66e9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_correction_record.py",
+      "bytes": 9432,
+      "sha256": "16e2adca768be6d6e3b5cb8c16f988b539a3c97c6f9ca576c40f39c12a0564f9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_demo.py",
+      "bytes": 4914,
+      "sha256": "ceac93bba46ef2ebb6ab5f7277e5d21da5533fe3309076318194f423b6e7ef3d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_entry.py",
+      "bytes": 2811,
+      "sha256": "726f3e39d488ad61a5589cd74b461187c6079710f66c6246f1ee2b20ef43c2ac",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_evaluation.py",
+      "bytes": 19296,
+      "sha256": "a587863cdee42cdfd350628c074be48743e0dc8544876469074cae0d00e768e0",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_evaluation_recovery.py",
+      "bytes": 5363,
+      "sha256": "bb078d6f49256db792741921e55b7f1a1873be1c4e177db7b439c97e2359ad40",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_forecast_backfill.py",
+      "bytes": 10031,
+      "sha256": "23de4bcfd36d2b4f9edafa4344b47094a2570b338fa4b3594276b09f921f292f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_forecast_record.py",
+      "bytes": 2930,
+      "sha256": "45ff43c687477faf147777953cdb31401b6aa283bae272a58b34aba5410796db",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_incidents.py",
+      "bytes": 10305,
+      "sha256": "a4e1425c3c2481ed574d09e70618cf8fa027732adc556dacfc90be92fd365559",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_model.py",
+      "bytes": 8413,
+      "sha256": "2d44ecbff042340db5111c594163a25333a3900770f540ae3d1a7502997356d8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_model_metrics.py",
+      "bytes": 9773,
+      "sha256": "4877cde33503f284c2919573eb404d76c792628b8049ed7102899f30d1e9299e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_observation_storage.py",
+      "bytes": 3360,
+      "sha256": "e31152276355675d4078d351e8caccaa9758c9d13fce460e1de90d00e15638a8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_operations.py",
+      "bytes": 9426,
+      "sha256": "23cc9005496e85cb327c6d44446882de63685505505ae9c6c15c5171046c8707",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_operations_capture.py",
+      "bytes": 6108,
+      "sha256": "434e88f8afe55c7fb61f121be548a866e13c362d7b4ced47b392849d66b8d3b5",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_operations_payload.py",
+      "bytes": 5065,
+      "sha256": "2c4298f0932a2670e2744f1d8dea72d7062120fb3631d96d2635823b6877b91a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_operations_probe.py",
+      "bytes": 5393,
+      "sha256": "16401014b992732a72aae4dc6263ee33ab930fccd296fadaa2f7c407caca4f73",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_recording_parity.py",
+      "bytes": 2033,
+      "sha256": "1f3d468fdd82dba55f22238321d2a9a64c3b265b3cd63d1f32928f7010a4a787",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_region_view.py",
+      "bytes": 29958,
+      "sha256": "0a887ca718257ff1d86d5c0166d45b0b04f09d62692cea1baf9d50730b412ac5",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_replay_data.py",
+      "bytes": 20187,
+      "sha256": "545d370f118df005fb10fb7aec2a39ee9e7b0b86680fd5119dc778c04646b05c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_runtime.py",
+      "bytes": 15568,
+      "sha256": "9f63aa4af0f8718eaded825772b48dc627af9a9f675cd334bbf6367e4816a9ab",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_runtime_child.py",
+      "bytes": 893,
+      "sha256": "2122370ae59b0674d510b7bcd6efb3fe1348eb958117695212b102655bf77a44",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_semantics.py",
+      "bytes": 8194,
+      "sha256": "fd5ff04d4d10ad98514aa2cbf2e1d8c17b8fa9d19b1743a26979717f01dac9aa",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_source.py",
+      "bytes": 4621,
+      "sha256": "a48c27bfc12b8506e985fe837558b3f54ac21810d723f116b5528fde59e9b5af",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_source_view.py",
+      "bytes": 3612,
+      "sha256": "281b772243bcf4281318936ed82d6ad3298dec269533040b33a0774c3ad3fa37",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_telemetry.py",
+      "bytes": 11754,
+      "sha256": "34f787a281841fe115c62466a6efacb02a78fe8e777e2107a698f2cbef84e67e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_telemetry_record.py",
+      "bytes": 5214,
+      "sha256": "85d39a03118247d08b09588fdd3e8de1122d355d151b0f76d2a92297b0cba494",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/team_update.py",
+      "bytes": 30840,
+      "sha256": "65582c14c068850cd0d0adda85c9df1c366d1b85697df143628a40969e6aa4da",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/update_resources.py",
+      "bytes": 2612,
+      "sha256": "1530de2db5acd33fa5ba7561880710052223a9191fe751b58ab0e60dead58f36",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/codecs/codec_v2.py",
+      "bytes": 11075,
+      "sha256": "7d9e01e388c72152d5448c4b6a20ce2dcf55bf6cd7b24af2625197a8fc2d3b1f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/codecs/metadata_pack.py",
+      "bytes": 4274,
+      "sha256": "bfbd321f4a9cd98bbe1dee5d0e8b5eae02674ddc52be42cbd5449fb9e156cfb6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/app.js",
+      "bytes": 83578,
+      "sha256": "d09203b2a1f93fbc72bda7a9d2e5b33e4edc8e06a0a513a19ed7456ec255609a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/baseline.json",
+      "bytes": 3513,
+      "sha256": "426e9a676de75cc65fe8bb886b1d3db76e690e6fd7aa3b00e9069847c6096bef",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/comm_state.js",
+      "bytes": 10868,
+      "sha256": "1ed0960534af8f07c3d9f824e0916c8cbbf45d15d84be3fe77bb8fc886883392",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/event_replay.js",
+      "bytes": 29241,
+      "sha256": "a0c3ef0176698ed53db6dfa2e93ea442945506e591a8e544c02b0b085221710a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/final_v1.js",
+      "bytes": 6260,
+      "sha256": "076a0e7e571ec1e910dd10cb40bc87c402c509681ed6234437b3888b439e18ee",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/flight_metrics.css",
+      "bytes": 6851,
+      "sha256": "e5fdfc94b16799f487e7f3395fa4105753358b337eeca2ee41e024869e0b9f19",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/flight_metrics.js",
+      "bytes": 27322,
+      "sha256": "95c0901dab160546bee5afb57de86bc6349de4452296613599083d9606330379",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/flight_radio.css",
+      "bytes": 3522,
+      "sha256": "c53fe1b2df83b53a07d4df0fe6f04b1eefbfe31d5bf6fe73100304c80b5190f6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/flight_radio.js",
+      "bytes": 21932,
+      "sha256": "4fa6fb81edb98a3825c015ce8f120185fb948b5a187b3c9b74d28dfbee6543df",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/forecast_evaluation.css",
+      "bytes": 8046,
+      "sha256": "49c92e03ab097cb173e346b98744d4a37e5d3074bd0c264ea7440b41ddc73c98",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/forecast_evaluation.js",
+      "bytes": 16398,
+      "sha256": "d1ffe48f5a5eebd6b545afdc19c6d9b5daf50daf0ff9a239311920e3b6ffdac8",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/geography.js",
+      "bytes": 13086,
+      "sha256": "2b664d056ab787f143caf2ad3ffffa089985195428cb1c3ef8202e0463d7f763",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_focus.js",
+      "bytes": 7669,
+      "sha256": "6a7add6c940da76e49daa2e5dcc74ccd3bb41d73eb1ffb882d48aae5ed875c6c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_map.js",
+      "bytes": 39220,
+      "sha256": "d2547bfdb75dda6111d1cf642a5ab5dde8e25e135b1c2b5e8e7bfb751bc011fc",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_playback_clock.js",
+      "bytes": 1583,
+      "sha256": "3502d500e924d48503174504d1d880f6896ebeb0704ec420125468a77e0975ed",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_radio.css",
+      "bytes": 3231,
+      "sha256": "e98a425962e4e2ced546903b10e11a97eb8f92f4e0009cd493e772936522edea",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_radio.js",
+      "bytes": 16093,
+      "sha256": "2d04ad352ce2597a4b4575f4a4afa175f7e8d6159ebcff867c6023616ae203a4",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_review.css",
+      "bytes": 5975,
+      "sha256": "66644448ba3cd8b5ae074a378148995c6846cc9f26fbd17765c78751f037e279",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_signals.js",
+      "bytes": 4743,
+      "sha256": "33110ae4ca1ba9b5f2ffd18be4e2b07b84457d39bd63d171f62a0ab8cf4db58c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_story.js",
+      "bytes": 4977,
+      "sha256": "ee00eef08bcca15b79f3c3d234aff8c7b2f3f92f93c4966a9158401259673e87",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_timeline.js",
+      "bytes": 3826,
+      "sha256": "14442c53a7304c46bc14a0025ca900e671a48b11f3a129ed256787b5475808dd",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/incident_visual.css",
+      "bytes": 7495,
+      "sha256": "e0fdfb1c8d81e374a0b5c40b1238d4f83c8553cd6fc8937f9cedf0d5ae7f74d6",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/index.html",
+      "bytes": 19771,
+      "sha256": "87f112e3eb954cebfa65080f10a99fab53d548888095a102e6c0074f5e6ed03e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/library.js",
+      "bytes": 10045,
+      "sha256": "80229c18eeccc33a3afd1aabee9cb11fc13f3348a685ed762550e5237ae673d4",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/main_plotly.css",
+      "bytes": 10495,
+      "sha256": "1aef9a86be014cda5bd35cbc9970f092507f600746e17c2a6512eabfb3c34f1d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/main_plotly.js",
+      "bytes": 48182,
+      "sha256": "bdc49d55e48f9f66e55f28e3b967e134f57c871aca13d0d6791549e9ddf71d1f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/map3d.js",
+      "bytes": 14571,
+      "sha256": "fa3956e070681d764f9b64a1524e2b5250d5364231c8b37685f2413793012828",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/map_status.js",
+      "bytes": 1275,
+      "sha256": "6f9b25138e95e8d3239a6d69c9b9bbd9065430d4a71e520c25b7f22946375d6f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/playback_shortcuts.js",
+      "bytes": 2225,
+      "sha256": "cce12100258fb4c05c15750b076ce59a9385a1370ab737d31524b49e4c2228ff",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/presentation.css",
+      "bytes": 6852,
+      "sha256": "85970a3796d1ed0cfcafa07aa49c00a9d2509b6c4082e4db234679d8c7f87eb3",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/presentation.js",
+      "bytes": 25568,
+      "sha256": "f6ee37dec5df8257b87c2ce5528b3b1e3e76e44ad04655284949005711e652fa",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/render.js",
+      "bytes": 15627,
+      "sha256": "bca8655f6259b0ed0d887c4958982228a7443600d354d28ac50301139bda988b",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/styles.css",
+      "bytes": 38404,
+      "sha256": "858f2a4f6a6d15c73a72244674f0f977731188a8a11bd56205d32008aa1df749",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/vendor/sangam/summaries.js",
+      "bytes": 4108,
+      "sha256": "80577c39e1eda0c747e4c9e573f5eb907ad6c5d95bddc166f7b2f42d55ada6f9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/viewer_desktop.py",
+      "bytes": 3806,
+      "sha256": "dc7e8ea7f9c91fd2c1f4ed6ce5e076b2960c9f2674f75493395b66695508030e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/viewer_package.py",
+      "bytes": 19192,
+      "sha256": "6936cbaadc40dbcf170352296e942f5813fdb2da69c6c33b6ac88d9ef04fd6e9",
+      "category": "packaged_file"
+    },
+    {
+      "path": "nicegui_dashboard/workspace.py",
+      "bytes": 11528,
+      "sha256": "191fe4878e241541dfe9602d170ed772e33e674991202d889588985b67460350",
+      "category": "packaged_file"
+    },
+    {
+      "path": "prepare_data.py",
+      "bytes": 745,
+      "sha256": "04a7c536048a284fd09b11d20576805be1e58eca768aea189f2dde6ef47aab57",
+      "category": "packaged_file"
+    },
+    {
+      "path": "render.yaml",
+      "bytes": 423,
+      "sha256": "efda18488d835022fcedd03a1f5043b1e05a135b55408e02a941bd22ee6d72fd",
+      "category": "packaged_file"
+    },
+    {
+      "path": "render_start.py",
+      "bytes": 592,
+      "sha256": "f79aa705a0c289a2c0dcbb662a831982cf4e4ea831484f49fc3bd014d21fc563",
+      "category": "packaged_file"
+    },
+    {
+      "path": "requirements.txt",
+      "bytes": 38,
+      "sha256": "7804b4be9d1cc96f1cce6c7041ea0d40c8241e475328574ad63f8e191ec5ba9e",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_contract/__init__.py",
+      "bytes": 132,
+      "sha256": "e0fc923430c65bb6c5b265be3dbe4a1d4336b07408c4132faab0bb29d606af23",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_contract/definitions.py",
+      "bytes": 14989,
+      "sha256": "5e71ed180cd4d5663aa24693990169cf6798fe2d16bffc465359b7bcf30a2a71",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_contract/validation.py",
+      "bytes": 15524,
+      "sha256": "dee1ad6e710a9a62a5af54e8efe9f2a7318b23eef87dafb7b74b1d7484eb3824",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/__init__.py",
+      "bytes": 95,
+      "sha256": "2346be0ccff89787b4db8b7c7d911e05c3e1655fe562acb9c96c7daff5e86f59",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/__main__.py",
+      "bytes": 2043,
+      "sha256": "96549fdfa1c963cf0043a8703a01c0babcb43de8bbcd4aed0eeb05230965724f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/common.py",
+      "bytes": 3572,
+      "sha256": "a3529e20487afc8ab783dbaded47be7bee5ad79319c35fbf3ec04442b5f53b3b",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/final_summary.py",
+      "bytes": 6766,
+      "sha256": "a1a2a90238bb9fcc429a3503d71e53cf28902a752d8a3f99686457a4a547198f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/http.py",
+      "bytes": 10718,
+      "sha256": "ccf315e94dd10a1edcb9956240fe7709f3730ae70fd54dba3fd07d328e6db665",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/import_results.py",
+      "bytes": 572,
+      "sha256": "fe0b27fc8511e93a8108196da9d3c6ca9c260dae7fd0876dfc6d7fc4f3c19bee",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/query.py",
+      "bytes": 13747,
+      "sha256": "eb862e9a87cd692bf5c76de5a9fee77e521c95acec369bd4562a699b15195ac1",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/registry.py",
+      "bytes": 30616,
+      "sha256": "18d95ea475707797b59da83968c916be400f0fbc6759cc4a4ed70db5080282d3",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/runner.py",
+      "bytes": 18542,
+      "sha256": "5296d095ca5630ba630ee444974e301baefd3695251336807973182439548b4c",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/sharing.py",
+      "bytes": 21047,
+      "sha256": "8f828ac11c671a682b522ab4b5291fc698f1d572f8017bfb746291a060a2f6ae",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/storage_policy.py",
+      "bytes": 2435,
+      "sha256": "81d155b5c1cd0d8b0dcaf2b3e7541c115e65fabd6e28aebb5756cd402da1cf6d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/summaries.py",
+      "bytes": 10260,
+      "sha256": "cb7421fdd327e79f3e049ae417e674ba1047f0d0040bbc92dfc703b3efc4628a",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_service/wrapper.py",
+      "bytes": 4590,
+      "sha256": "dd48d96a6059f7f278df891a9cb776e9f97cd1a9cea6daf2217cbc1e7125c592",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/app.js",
+      "bytes": 77040,
+      "sha256": "3f5752d4a38047e6c88a95f50b36394b5e1756d21f02b44faa88ebcdc04d2e36",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/final_v1.js",
+      "bytes": 4256,
+      "sha256": "839a28f27ed796bb578a06671c63485bc3b12724097fadb73011394e98270f1d",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/geography.js",
+      "bytes": 1766,
+      "sha256": "55f810ab8f2d4caecfa4d1fd8318361d82bbde9747331b9fe57660c314dae213",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/index.html",
+      "bytes": 13943,
+      "sha256": "de9743a7d6dba36751a9e2d4e265280248a313061896bbdc753e25e6460d0eba",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/library.js",
+      "bytes": 8957,
+      "sha256": "a5a539c85a1d76b79cbfa5bcf713e349d413e12f8b03423743203d07191cc743",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/map3d.js",
+      "bytes": 14053,
+      "sha256": "d7eb46f05d89bf8302527b52d3da40e566036137370948ab87ee7ea1e00cb812",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/render.js",
+      "bytes": 15019,
+      "sha256": "00e0e9771bc2e4513dd714c303a2e98946b1e80bbe1451c3eab7f10b068e56b5",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/styles.css",
+      "bytes": 31275,
+      "sha256": "85999844bae96466c685ff77cfc10b21ed1a666bd41a3ff31f83277c8be177ff",
+      "category": "packaged_file"
+    },
+    {
+      "path": "result_service/dashboard_ui/summaries.js",
+      "bytes": 2973,
+      "sha256": "59353af1075fa07ca1097f78020ff396841b269762a2446cf2fa330bf86efb9f",
+      "category": "packaged_file"
+    },
+    {
+      "path": "settings.local.json",
+      "bytes": 138,
+      "sha256": "c70697f368366bd0a059ccf7b0c2d3f29e514e4d09a786ab43c06c67ae300754",
+      "category": "packaged_file"
+    }
+  ]
+}

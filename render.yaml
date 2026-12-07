@@ -1,0 +1,15 @@
+services:
+  - type: web
+    name: uav-viewer-bundang-teheran
+    runtime: python
+    plan: free
+    buildCommand: python prepare_data.py && pip install -r requirements.txt
+    startCommand: python -B render_start.py
+    healthCheckPath: /healthz
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.13.9
+      - key: UAV_READ_ONLY
+        value: "true"
+      - key: UAV_BIND_HOST
+        value: 0.0.0.0

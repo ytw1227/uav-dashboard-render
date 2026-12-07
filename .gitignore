@@ -1,0 +1,8 @@
+__pycache__/
+.venv/
+venv/
+.nicegui/
+*.pyc
+data/results/catalog.sqlite*
+data/results/*.lock
+data/results/bundles/**/data.sqlite

@@ -1,0 +1,22 @@
+[
+  {
+    "path": "data/results/bundles/nominal-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/data.sqlite",
+    "sha256": "51831ee2976ed06154777e9830b40c80a5210c0ea42b9c97af4e6607d20a72cb",
+    "size": 46284800
+  },
+  {
+    "path": "data/results/bundles/nominal-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/data.sqlite",
+    "sha256": "14c70a41a4c3e722f14606a398260a4d229499b4fa5390dbc01d8074d4176ad3",
+    "size": 25247744
+  },
+  {
+    "path": "data/results/bundles/team-10d1497f5a65f2ec2e21b5419296/rev-630c6c9d6964991cc193b3fa/data.sqlite",
+    "sha256": "f5a26cfe5e95d04ca9379fcfcf22e1e44306908758c200153023f39ee32588c6",
+    "size": 47321088
+  },
+  {
+    "path": "data/results/bundles/team-aa493b5f576c1019972a1aecfb1a/rev-f6d2a8c8c30c61e7eb90d2c4/data.sqlite",
+    "sha256": "25a29a0787b950e86f9507b55da159dae64f3d4bf3d2d7da34a358a8df31396f",
+    "size": 25571328
+  }
+]

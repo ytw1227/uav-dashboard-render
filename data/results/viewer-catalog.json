@@ -1,0 +1,35 @@
+{
+  "schema_version": 1,
+  "records": [
+    {
+      "region": "bundang",
+      "sha": "e7f4517a83949f2a955df3dcaa041e939328364c",
+      "flights": {
+        "v21": {
+          "run_id": "team-aa493b5f576c1019972a1aecfb1a",
+          "revision": "rev-f6d2a8c8c30c61e7eb90d2c4"
+        },
+        "nominal": {
+          "run_id": "nominal-aa493b5f576c1019972a1aecfb1a",
+          "revision": "rev-f6d2a8c8c30c61e7eb90d2c4"
+        }
+      },
+      "finished_at": "2026-11-24T14:15:54+00:00"
+    },
+    {
+      "region": "teheran",
+      "sha": "e7f4517a83949f2a955df3dcaa041e939328364c",
+      "flights": {
+        "v21": {
+          "run_id": "team-10d1497f5a65f2ec2e21b5419296",
+          "revision": "rev-630c6c9d6964991cc193b3fa"
+        },
+        "nominal": {
+          "run_id": "nominal-10d1497f5a65f2ec2e21b5419296",
+          "revision": "rev-630c6c9d6964991cc193b3fa"
+        }
+      },
+      "finished_at": "2026-11-24T15:18:06+00:00"
+    }
+  ]
+}

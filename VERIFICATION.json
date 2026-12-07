@@ -1,0 +1,21 @@
+{
+  "regions": [
+    "bundang",
+    "teheran"
+  ],
+  "latest_completed_commit": "e7f4517a83949f2a955df3dcaa041e939328364c",
+  "immutable_flights": 4,
+  "browser_checks": "both modes, playback, comparison, current model, drone camera and incident playback passed",
+  "errors": [],
+  "failed_requests": [],
+  "memory": {
+    "working_set_bytes": 186814464,
+    "platform": "Windows local test, not a Render measurement",
+    "peak_working_set_bytes": 272076800,
+    "private_bytes": 144936960,
+    "process": 6552
+  },
+  "gzip_restore_sha256": "all four databases restored byte-for-byte",
+  "Render": "official Blueprint JSON schema validated; actual Render deployment and Linux/concurrent-user memory not yet measured",
+  "original_desktop": "50-map selection preserved; copied-source hashes checked during export; no original code or configuration writes"
+}
